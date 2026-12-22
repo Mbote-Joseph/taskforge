@@ -36,7 +36,7 @@ jobs:
         working-directory: frontend
       - name: Serve the app for every path (single-page app)
         run: cp frontend/dist/taskforge/browser/index.html frontend/dist/taskforge/browser/404.html
-      - uses: actions/upload-pages-artifact@v3
+      - uses: actions/upload-pages-artifact@v5
         with:
           path: frontend/dist/taskforge/browser
 
