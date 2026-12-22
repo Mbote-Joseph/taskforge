@@ -1,0 +1,50 @@
+.venv/
+.env
+__pycache__/
+*.sqlite3*
+node_modules/
+.angular/
+dist/
+.DS_Store
+
+# Added by RepoPilot
+# Secrets
+.env.*
+!.env.example
+!.env.sample
+*.pem
+*.key
+*.p12
+id_rsa*
+credentials.json
+
+# OS and editors
+Thumbs.db
+.idea/
+*.swp
+*.log
+
+# Node
+build/
+coverage/
+.next/
+.nuxt/
+.turbo/
+.vite/
+npm-debug.log*
+yarn-error.log*
+
+# Python
+*.py[cod]
+venv/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+.coverage
+htmlcov/
+
+# Django
+db.sqlite3
+staticfiles/
+media/
